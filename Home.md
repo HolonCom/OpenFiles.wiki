@@ -15,7 +15,7 @@ The first version was called OpenDocument until somebody pointed out that this g
 
 ## TIP
 ### Log4Net
-you might want to add this to your DotNetNuke.log4net.config file (just above the </log4net> tag )
+you might want to add this to your DotNetNuke.log4net.config file (just above the log4net closing tag )
 
     <logger name="OpenFiles">
       <level value="Info"/>
