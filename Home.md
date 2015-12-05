@@ -15,9 +15,17 @@ Follow this procedure to upgrade successfully to OpenFiles v2.0
 
 
 
-## TIP
-### Log4Net
-you might want to add this to your DotNetNuke.log4net.config file (just above the log4net closing tag )
+# TIPS
+## Customize OpenFiles
+You can copy following files to ~/Portals/<portal>/OpenFiles/ to customize them
+
+* schema.json
+* options.json
+* images-schema.json
+* images-options.json
+
+## Log4Net
+You might want to add this to your DotNetNuke.log4net.config file (just above the log4net closing tag )
 
     <logger name="OpenFiles">
       <level value="Info"/>
