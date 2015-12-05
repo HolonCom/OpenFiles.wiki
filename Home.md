@@ -5,7 +5,8 @@ Welcome to the OpenFiles wiki!
 ## IMPORTANT NOTICE - How to upgrade from OpenDocument?
 The first version was called OpenDocument until somebody pointed out that this gave some confusion due to the fact that an old Dnn Document solution was called the same.
 
-Follow this procedure to upgrade successfully.
+Follow this procedure to upgrade successfully to OpenFiles v2.0
+
 1. Upgrade to OpenDocument 1.1
 2. Uninstall OpenDocument 1.1 (with Delete Files)
 3. Install OpenFiles 2.0
