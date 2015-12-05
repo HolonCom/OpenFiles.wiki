@@ -24,6 +24,13 @@ You can copy following files to ~/Portals/<portal>/OpenFiles/ to customize them
 * images-schema.json
 * images-options.json
 
+## How to Reindex 
+OpenFiles will create a Lucene index from the content of PDF files. 
+
+The index is automatically created (~/app_data/OpenFiles/lucene-index) and new documents will be added via a scheduled task (every 30 minutes).
+
+You could create a HOST page and put the OpenFiles module on there.  This will enable you to ReIndex. You could also just delete the folder ~/app_data/OpenFiles/lucene-index. The index will then be recreated when queried.
+
 ## Log4Net
 You might want to add this to your DotNetNuke.log4net.config file (just above the log4net closing tag )
 
